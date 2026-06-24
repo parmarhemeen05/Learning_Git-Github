@@ -3,7 +3,7 @@ A beginner-friendly repository for learning Git and GitHub fundamentals, includi
 
 # Learning Git & GitHub
 
-This repository contains my Git and GitHub learning journey. It includes practice commands, version control concepts, branching strategies, merge operations, pull requests, and collaboration workflows.
+This repository contains my Git and GitHub learning journey. It includes practice commands, version control concepts, branching strategies, merge operations, pull request.
 
 ## Topics Covered
 - Git Installation & Setup
